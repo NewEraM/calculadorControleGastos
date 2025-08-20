@@ -1,0 +1,79 @@
+/* === Estilo geral === */
+body {
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle, #856a6a, #d9d9d9);
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Centralizar o conteúdo */
+main {
+    max-width: 500px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-color: #333;
+}
+
+/* Campos */
+input, select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #4CAF50;
+}
+
+/* Botão */
+button {
+    padding: 12px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+/* Valores */
+p {
+    font-size: 18px;
+    margin: 8px 0;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+/* Cada categoria com uma cor */
+#alimentacao { background: #ffe0b2; }
+#transporte { background: #c8e6c9; }
+#saude      { background: #ffcdd2; }
+#lazer      { background: #bbdefb; }
+#outros     { background: #e1bee7; }
+#total      { background: #d1c4e9; font-weight: bold; }
